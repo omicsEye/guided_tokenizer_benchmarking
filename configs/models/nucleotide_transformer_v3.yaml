@@ -1,0 +1,5 @@
+name: NucleotideTransformer_v3
+hf_path: InstaDeepAI/nucleotide-transformer-v3
+conda_env: mgx_nt
+architecture: snr
+max_length: 512

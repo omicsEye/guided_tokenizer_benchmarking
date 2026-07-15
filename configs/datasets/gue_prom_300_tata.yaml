@@ -1,0 +1,11 @@
+name: gue_prom_300_tata
+source: gue
+path: /data/gt_benchmarks/gue/GUE
+subtask: prom_300_tata
+text_column: sequence
+label_column: label
+num_classes: 2
+task_type: classification
+# leannmlindsey/GUE downloads into gue/GUE/<subtask>/{train,dev,test}.csv —
+# path here includes the nested GUE/ dir so loader.py's
+# {path}/{subtask}/{split}.csv resolves correctly.

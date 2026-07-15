@@ -1,0 +1,7 @@
+name: gue_human_tf_4
+source: gue
+path: /data/gt_benchmarks/gue/GUE
+subtask: human_tf_4
+num_classes: 2
+text_column: sequence
+label_column: label

@@ -1,0 +1,7 @@
+name: gue_virus_species_40
+source: gue
+path: /data/gt_benchmarks/gue/GUE
+subtask: virus_species_40
+num_classes: 25
+text_column: sequence
+label_column: label

@@ -1,0 +1,14 @@
+name: reslens_amr_short
+source: hf
+path: omicseye/short_read_data
+text_column: Sequence
+label_column: Class
+num_classes: 13
+task_type: classification
+train_split: train
+val_split: validation
+test_split: test
+# 13 string class labels (12 drug classes + non_ARG), not binary as originally
+# assumed during scaffolding — confirmed by inspecting the dataset directly.
+# Labels are strings; loader.py needs a ClassLabel cast before training
+# (not yet added — fine for FASTA/k-mer extraction, which key by string class).

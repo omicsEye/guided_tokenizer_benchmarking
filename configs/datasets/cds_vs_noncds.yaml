@@ -1,0 +1,15 @@
+name: cds_vs_noncds
+source: gbm
+path: katarinagresova/Genomic_Benchmarks_demo_coding_vs_intergenomic_seqs
+text_column: seq
+label_column: label
+num_classes: 2
+seq_length: 200
+task_type: classification
+train_split: train
+val_split: validation
+test_split: test
+# Corrected repo id: the real HF dataset has a "Genomic_Benchmarks_" prefix
+# (katarinagresova/demo_coding_vs_intergenomic_seqs, guessed during
+# scaffolding, 404s). Only train/test splits exist upstream; loader.py
+# auto-carves a validation split from train.

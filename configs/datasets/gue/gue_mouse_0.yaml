@@ -1,0 +1,7 @@
+name: gue_mouse_0
+source: gue
+path: /data/gt_benchmarks/gue/GUE
+subtask: mouse_0
+num_classes: 2
+text_column: sequence
+label_column: label

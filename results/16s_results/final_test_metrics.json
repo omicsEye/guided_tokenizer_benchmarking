@@ -1,0 +1,16 @@
+{
+  "n_test_sequences": 214400,
+  "max_per_class": 50,
+  "gt_checkpoint": "/scratch/rahlab/vedant/gt_16s/original_repro/seqLens_4096_512_89M-at-base-multi_gt_16s-um_ce-loss-random-length_lr_1e-4/step_74000",
+  "vanilla_checkpoint": "/scratch/rahlab/vedant/gt_16s/original_repro/seqLens_4096_512_89M-at-base-multi_16s-um_ce-loss-random-length_lr_1e-4/step_88000",
+  "gt_model": {
+    "test_accuracy": 0.9966417910447761,
+    "test_f1_macro": 0.9963071383439351
+  },
+  "bpe_model": {
+    "test_accuracy": 0.9970149253731343,
+    "test_f1_macro": 0.9967512384123033
+  },
+  "n_sequences_with_gt_tokens": 2077,
+  "fraction_sequences_with_gt_tokens": 0.0096875
+}

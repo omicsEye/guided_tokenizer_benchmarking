@@ -1,0 +1,49 @@
+experiment_id: ablation_seqLens_89M_freq_tokens_cds_vs_noncds_seed3
+model:
+  name: seqLens_89M
+  hf_path: omicseye/seqLens_4096_512_89M-at-base-multi
+  conda_env: mgx_seqlens
+  architecture: bert
+  max_length: 512
+  embedding_attr_path: base_model.embeddings.word_embeddings
+dataset:
+  name: cds_vs_noncds
+  source: gbm
+  path: katarinagresova/Genomic_Benchmarks_demo_coding_vs_intergenomic_seqs
+  text_column: seq
+  label_column: label
+  num_classes: 2
+  task_type: classification
+  seq_length: 200
+  train_split: train
+  val_split: validation
+  test_split: test
+  subtask: null
+tokenization:
+  strategy: freq_tokens
+  num_tokens: null
+  kmer_k: 6
+  init_method: mean_subword
+  motifs_path: null
+  elbow_curve: convex
+  elbow_direction: decreasing
+  weighted_source: finetuned
+training:
+  seed: 3
+  num_epochs: 10
+  train_batch_size: 32
+  eval_batch_size: 64
+  learning_rate: 2.0e-05
+  weight_decay: 0.01
+  warmup_ratio: 0.06
+  gradient_accumulation_steps: 1
+  fp16: true
+  early_stopping_patience: 3
+  eval_strategy: epoch
+  save_strategy: epoch
+  load_best_model_at_end: true
+  metric_for_best_model: f1_macro
+output_root: benchmarking/results
+use_wandb: false
+wandb_project: guided-tokenizer-benchmark
+notes: ''

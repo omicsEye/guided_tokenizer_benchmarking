@@ -1,0 +1,10 @@
+name: gbm_human_enhancers_cohn
+source: gbm
+path: katarinagresova/Genomic_Benchmarks_human_enhancers_cohn
+text_column: seq
+label_column: label
+num_classes: 2
+task_type: classification
+train_split: train
+val_split: validation
+test_split: test

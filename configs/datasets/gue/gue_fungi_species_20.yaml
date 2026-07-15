@@ -1,0 +1,7 @@
+name: gue_fungi_species_20
+source: gue
+path: /data/gt_benchmarks/gue/GUE
+subtask: fungi_species_20
+num_classes: 20
+text_column: sequence
+label_column: label

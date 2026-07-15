@@ -1,0 +1,49 @@
+experiment_id: dedupN1000_seqLens_89M_freq_tokens_reslens_amr_short_seed4
+model:
+  name: seqLens_89M
+  hf_path: omicseye/seqLens_4096_512_89M-at-base-multi
+  conda_env: mgx_seqlens
+  architecture: bert
+  max_length: 512
+  embedding_attr_path: base_model.embeddings.word_embeddings
+dataset:
+  name: reslens_amr_short
+  source: hf
+  path: omicseye/short_read_data
+  text_column: Sequence
+  label_column: Class
+  num_classes: 13
+  task_type: classification
+  seq_length: null
+  train_split: train
+  val_split: validation
+  test_split: test
+  subtask: null
+tokenization:
+  strategy: freq_tokens
+  num_tokens: 1000
+  kmer_k: 6
+  init_method: mean_subword
+  motifs_path: null
+  elbow_curve: convex
+  elbow_direction: decreasing
+  weighted_source: finetuned
+training:
+  seed: 4
+  num_epochs: 10
+  train_batch_size: 32
+  eval_batch_size: 64
+  learning_rate: 2.0e-05
+  weight_decay: 0.01
+  warmup_ratio: 0.06
+  gradient_accumulation_steps: 1
+  fp16: true
+  early_stopping_patience: 3
+  eval_strategy: epoch
+  save_strategy: epoch
+  load_best_model_at_end: true
+  metric_for_best_model: f1_macro
+output_root: benchmarking/results
+use_wandb: false
+wandb_project: guided-tokenizer-benchmark
+notes: ''

@@ -1,0 +1,10 @@
+name: 16s_genus
+source: local
+path: /data/gt_benchmarks/16s
+text_column: sequence
+label_column: label
+num_classes: 4288
+task_type: classification
+train_split: train
+val_split: validation
+test_split: test

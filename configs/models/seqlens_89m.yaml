@@ -1,0 +1,6 @@
+name: seqLens_89M
+hf_path: omicseye/seqLens_4096_512_89M-at-base-multi
+conda_env: mgx_seqlens
+architecture: bert
+max_length: 512
+embedding_attr_path: base_model.embeddings.word_embeddings

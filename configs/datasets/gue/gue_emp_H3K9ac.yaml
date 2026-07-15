@@ -1,0 +1,7 @@
+name: gue_emp_H3K9ac
+source: gue
+path: /data/gt_benchmarks/gue/GUE
+subtask: emp_H3K9ac
+num_classes: 2
+text_column: sequence
+label_column: label

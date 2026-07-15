@@ -1,0 +1,11 @@
+name: reslens_amr_long
+source: hf
+path: omicseye/long_read_data
+text_column: Sequence
+label_column: Class
+num_classes: 13
+task_type: classification
+train_split: train
+val_split: validation
+test_split: test
+# Same 13-class schema as reslens_amr_short — see that file's note.

@@ -1,0 +1,5 @@
+name: NucleotideTransformer_v2
+hf_path: InstaDeepAI/nucleotide-transformer-v2-500m-multi-species
+conda_env: mgx_ntv2
+architecture: kmer
+max_length: 512

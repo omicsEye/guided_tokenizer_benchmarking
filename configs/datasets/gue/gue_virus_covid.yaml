@@ -1,0 +1,7 @@
+name: gue_virus_covid
+source: gue
+path: /data/gt_benchmarks/gue/GUE
+subtask: virus_covid
+num_classes: 9
+text_column: sequence
+label_column: label

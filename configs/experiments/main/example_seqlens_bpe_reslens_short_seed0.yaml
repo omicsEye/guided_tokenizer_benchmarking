@@ -1,0 +1,31 @@
+experiment_id: main_seqlens_bpe_reslens_amr_short
+model:
+  name: seqLens_89M
+  hf_path: omicseye/seqLens_4096_512_89M-at-base-multi
+  conda_env: mgx_seqlens
+  architecture: bert
+  max_length: 512
+dataset:
+  name: reslens_amr_short
+  source: hf
+  path: omicseye/short_read_data
+  text_column: sequence
+  label_column: label
+  num_classes: 2
+  task_type: classification
+  train_split: train
+  val_split: validation
+  test_split: test
+tokenization:
+  strategy: bpe_vanilla
+training:
+  seed: 0
+  num_epochs: 10
+  train_batch_size: 32
+  eval_batch_size: 64
+  learning_rate: 2.0e-5
+  metric_for_best_model: f1_macro
+output_root: benchmarking/results
+use_wandb: true
+wandb_project: guided-tokenizer-benchmark
+notes: "Example hand-written config — see generate_sweep_configs.py for the full matrix."

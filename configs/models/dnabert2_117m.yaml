@@ -1,0 +1,6 @@
+name: DNABERT2_117M
+hf_path: zhihan1996/DNABERT-2-117M
+conda_env: mgx_dnabert
+architecture: bert
+max_length: 512
+embedding_attr_path: base_model.embeddings.word_embeddings

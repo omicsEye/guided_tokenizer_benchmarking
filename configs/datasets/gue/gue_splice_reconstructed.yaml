@@ -1,0 +1,7 @@
+name: gue_splice_reconstructed
+source: gue
+path: /data/gt_benchmarks/gue/GUE
+subtask: splice_reconstructed
+num_classes: 3
+text_column: sequence
+label_column: label
