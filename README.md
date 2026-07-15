@@ -21,6 +21,25 @@ Built on top of the `guided_tokenizer` library and `examples/` at the repo
 root — see those for the underlying GT tokenizer/vocab-expansion API this
 code wraps.
 
+## Guided Tokenization
+
+Guided Tokenization (GT) is a supervised, task-specific vocabulary-adaptation
+strategy for fine-tuning genomic language models. Standard tokenizers (BPE,
+k-mer) can fragment biologically meaningful subsequences — e.g. splitting a
+TATA box promoter motif across multiple tokens — which loses signal that's
+relevant to the downstream classification task. GT identifies task-relevant
+motifs from labeled training data (via class-specific k-mer frequency and/or
+gradient-based attribution), adds them to the tokenizer's vocabulary, and
+initializes their embeddings from the mean of their constituent subword
+embeddings so they inherit the pretrained model's existing representations.
+At tokenization time, these motifs are preserved as single tokens rather than
+being split apart by the base BPE merges.
+
+This repository contains the benchmarking, training, and evaluation harness
+used to produce every reported comparison in the paper. The token-selection
+methodology itself (how motifs are scored and selected) is described in the
+paper's Methods and is under IP review — see Code Availability above.
+
 ## Layout
 
 ```
